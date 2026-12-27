@@ -1,0 +1,17 @@
+{
+  "name": "winter-borrowed-weather",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "How much does tomorrow’s weather flatter a forecast? A reproducible audit of hourly rentals in Washington, DC.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/borrowed-weather/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/borrowed-weather/results.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py borrowed-weather"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
